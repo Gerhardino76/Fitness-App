@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101512"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="PadelFit 50+">
+<meta name="description" content="Dein 15-Minuten-Trainingscoach für Muskelaufbau, Padel und Rückenbewusstsein.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>PadelFit 50+</title>
+<style>
+:root{--bg:#101512;--panel:#1b241f;--line:#303d34;--lime:#c5f36b;--muted:#9ba99f;--warn:#30271b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f4f7f3;font:15px system-ui,-apple-system,sans-serif;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+header{padding:16px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#101512ed;z-index:4}
+.brand{display:flex;gap:10px;align-items:center;font-weight:900;letter-spacing:1px}.logo{background:var(--lime);color:#142016;border-radius:11px;width:38px;height:38px;display:grid;place-items:center;font-size:22px}
+small,.muted{color:var(--muted)}.eyebrow{font-size:11px;letter-spacing:1.5px;color:var(--lime);font-weight:800}
+main{max-width:760px;margin:auto}.screen{display:none;padding:17px 15px 25px}.screen.active{display:block}
+h1{font-size:28px;line-height:1.13;margin:7px 0 10px}h2{font-size:18px;margin:0 0 12px}h3{font-size:15px;margin:0 0 7px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:15px;margin:12px 0}
+.hero{background:linear-gradient(130deg,#28392a,#19251e);border-color:#526344}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:9px}.stat{background:#202b24;border-radius:13px;padding:12px}.stat strong{font-size:23px;display:block}
+.btn{background:var(--lime);color:#142016;border:0;border-radius:12px;padding:12px 15px;font-weight:800}.btn.secondary{background:#29362e;color:white;border:1px solid #405044}.btn.full{width:100%;margin-top:12px}
+.tag{font-size:10px;color:var(--lime);background:#33422d;padding:5px 8px;border-radius:30px}
+.bar{height:7px;background:#354239;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--lime)}
+.nav{position:fixed;bottom:0;left:0;right:0;z-index:5;display:grid;grid-template-columns:repeat(6,1fr);background:#1a231e;border-top:1px solid var(--line);padding:8px 2px calc(8px + env(safe-area-inset-bottom))}
+.nav button{border:0;background:none;color:#9eaaa2;font-size:10px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:5px 0}.nav button b{font-size:19px}.nav button.active{color:var(--lime)}
+.day,.row{display:flex;justify-content:space-between;align-items:center;gap:9px;padding:11px 0;border-bottom:1px solid var(--line)}.day:last-child,.row:last-child{border:0}
+.day button,.pill{background:#29362e;color:white;border:1px solid #405044;border-radius:9px;padding:8px 10px;font-size:12px}
+.weekbtn{border:1px solid #435047;background:transparent;color:#dce5dc;padding:8px 10px;border-radius:9px}.weekbtn.sel{background:#394a32;border-color:var(--lime);color:var(--lime)}
+.exercise{display:grid;grid-template-columns:82px 1fr;gap:11px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}.exercise:last-child{border:0}
+.exercise img{width:82px;height:70px;object-fit:cover;border-radius:11px;background:#29362e}.exercise p{margin:4px 0;font-size:12px;color:var(--muted)}
+input{width:100%;background:#101813;border:1px solid #405044;border-radius:9px;padding:10px;color:white;margin-top:5px}
+.notice{background:var(--warn);border:1px solid #715a35;border-radius:12px;padding:12px;color:#f2d5a5;font-size:12px;line-height:1.5}
+.good{background:#263629;border:1px solid #465d40;border-radius:12px;padding:12px;color:#d6edc4;font-size:12px;line-height:1.5}
+.timer{font-size:52px;font-weight:850;font-variant-numeric:tabular-nums;color:var(--lime);text-align:center}
+.hidden{display:none!important}.video{color:var(--lime);font-size:12px;text-decoration:none}.checks{display:flex;align-items:center;gap:9px;margin:10px 0}.checks input{width:18px}
+.coach{border-left:3px solid var(--lime);padding:9px 12px;background:#202b24;border-radius:0 10px 10px 0;font-size:13px;line-height:1.5}
+@media(min-width:650px){.nav{position:sticky;max-width:760px;margin:auto;border-radius:14px}.screen{padding:24px}.exercise{grid-template-columns:100px 1fr}.exercise img{width:100px;height:78px}}
+</style></head>
+<body>
+<header><div class="brand"><div class="logo">P</div><div>PADEL<span style="color:var(--lime)">FIT</span> 50+<div class="muted" style="font-size:9px;font-weight:500">YOUR STRONGER GAME STARTS HERE</div></div></div><span class="tag">8 WOCHEN</span></header>
+<main>
+<section class="screen active" id="home"><div class="eyebrow">DEIN TRAININGSCOACH</div><h1>Stärker werden.<br><span style="color:var(--lime)">Definiert bleiben.</span></h1><p class="muted">Dein persönlicher 15-Minuten-Plan für Kraft, Core und Padel.</p>
+<div class="panel hero"><div class="eyebrow">HEUTE</div><h2 id="todayTitle">Training</h2><p class="muted" id="todayDesc"></p><span class="tag">15 MIN · 8 / 16 KG</span><button class="btn full" onclick="App.today()">Training starten →</button></div>
+<div class="grid2"><div class="stat"><small>TRAININGSTAGE</small><strong id="sessionCount">0</strong><small>abgeschlossen</small></div><div class="stat"><small>PROGRAMMWOCHE</small><strong id="weekStat">01 / 08</strong><small>deines Plans</small></div></div>
+<div class="panel"><div class="row"><h2>8-Wochen-Ziel</h2><b id="pct" style="color:var(--lime)">0%</b></div><div class="bar"><i id="bar" style="width:0%"></i></div><p class="muted" style="font-size:12px">Regelmäßigkeit schlägt Perfektion.</p></div>
+<div class="panel"><h2>Coach-Empfehlung</h2><div class="coach" id="coachHome">Dein Coach erstellt eine Empfehlung anhand deiner Einträge.</div></div></section>
+
+<section class="screen" id="training"><div class="eyebrow">DEIN PROGRAMM</div><h1>Training</h1><p class="muted">8 Wochen · 15 Minuten täglich.</p><div id="weeks" style="display:flex;gap:5px;flex-wrap:wrap;margin:15px 0"></div><div class="panel"><h2 id="weekTitle">Woche 1</h2><div id="days"></div></div><div id="detail" class="panel hidden"><div class="row"><h2 id="detailTitle">Einheit</h2><button class="pill" onclick="App.closeDetail()">✕</button></div><div id="exercises"></div><div class="notice">Bei Rückenschmerzen oder ausstrahlenden Beschwerden nicht durchtrainieren. Belastung abbrechen und fachlich abklären.</div><button class="btn full" onclick="App.complete()">Einheit abschließen ✓</button></div></section>
+
+<section class="screen" id="library"><div class="eyebrow">BEWEGUNGSBIBLIOTHEK</div><h1>Übungen lernen</h1><p class="muted">Illustrationen, Technikhinweise und Video-Suchlinks zu jeder Bewegung.</p><div id="libraryList"></div></section>
+
+<section class="screen" id="padel"><div class="eyebrow">COURT PERFORMANCE</div><h1>Padel-Modus 🎾</h1><div class="panel"><h2>Aufwärmen · 4 Minuten</h2><div id="warmup"></div><button class="btn full" onclick="App.timer(240,'Padel-Aufwärmen')">Timer starten</button></div><div class="panel"><h2>Spiel dokumentieren</h2><label>Spielzeit (Minuten)<input id="playMin" type="number" placeholder="90"></label><label>Belastung (1–10)<input id="playEff" type="number" min="1" max="10" placeholder="6"></label><button class="btn full" onclick="App.savePadel()">Spiel speichern</button><small id="padelMsg"></small></div><div class="panel"><h2>Padel-Kraftbausteine</h2><p class="muted">Seitliche Schritte, Einbeinstand, Wadenheben und Schulterblattkontrolle – schmerzfrei und kontrolliert.</p></div></section>
+
+<section class="screen" id="back"><div class="eyebrow">SMART & KONTROLLIERT</div><h1>Rücken-Check</h1><div class="notice">Dieser Check ist keine Diagnose und keine Trainingsfreigabe. Bitte stimme die Übungen bei bestehenden Rückenproblemen mit einer Ärztin, einem Arzt oder einer Physiotherapeutin bzw. einem Physiotherapeuten ab.</div><div class="panel"><h2>Wie fühlt sich dein Rücken heute an?</h2><div id="painChoices"></div><div id="painAdvice" class="good" style="margin-top:12px"></div></div><div class="panel"><h2>Coach-Regeln</h2><p class="muted">Schmerzfreie Beweglichkeit vor Last. Keine Schwungübungen, keine erzwungenen Rotationen. Bei neuen Blasen-/Darmstörungen, Taubheit im Schritt oder rasch zunehmender Beinschwäche sofort medizinische Hilfe.</p></div></section>
+
+<section class="screen" id="nutrition"><div class="eyebrow">FUEL YOUR BODY</div><h1>Ernährung</h1><div class="panel"><h2>Eiweißziel · 130–145 g / Tag</h2><label>Heute gegessenes Eiweiß (g)<input id="protein" type="number" placeholder="z. B. 85"></label><button class="btn full" onclick="App.saveProtein()">Speichern</button><div class="bar" style="margin-top:12px"><i id="proteinBar" style="width:0%"></i></div><small id="proteinText">Noch nichts eingetragen</small></div><div class="panel"><h2>Ernährungsprinzipien</h2><p class="muted">Protein in jeder Mahlzeit · Gemüse und Ballaststoffe · ausreichend trinken · falls Fettabbau nötig ist, nur moderates Kaloriendefizit.</p></div></section>
+
+<section class="screen" id="progress"><div class="eyebrow">YOUR JOURNEY</div><h1>Fortschritt</h1><div class="grid2"><div class="stat"><small>KRAFT-EINHEITEN</small><strong id="pSessions">0</strong></div><div class="stat"><small>PADEL-SPIELE</small><strong id="pPadel">0</strong></div></div><div class="panel"><h2>Körperdaten</h2><label>Gewicht (kg)<input id="weight" type="number" step=".1" placeholder="85"></label><label>Bauchumfang (cm)<input id="waist" type="number" step=".1" placeholder="95"></label><button class="btn full" onclick="App.measure()">Messung speichern</button><div id="measureHistory" class="muted" style="font-size:12px;margin-top:10px"></div></div><div class="panel"><h2>Trainingshistorie</h2><div id="history" class="muted" style="font-size:12px"></div></div><div class="panel"><h2>Wochenfortschritt</h2><div id="weekProgress"></div></div><button class="btn secondary full" onclick="App.export()">Daten exportieren ↓</button></section>
+</main>
+<nav class="nav"><button class="active" data-tab="home"><b>⌂</b>Start</button><button data-tab="training"><b>🏋️</b>Training</button><button data-tab="library"><b>▣</b>Übungen</button><button data-tab="padel"><b>🎾</b>Padel</button><button data-tab="back"><b>🛡️</b>Rücken</button><button data-tab="progress"><b>◷</b>Profil</button></nav>
+<div id="timerModal" class="hidden" style="position:fixed;inset:0;background:#0b100def;z-index:9;align-items:center;justify-content:center;padding:20px"><div class="panel" style="width:100%;max-width:380px;text-align:center;padding:25px"><h2 id="timerName">Timer</h2><div class="timer" id="timerDisplay">15:00</div><p id="timerStatus" class="muted">Bereit</p><button class="btn" id="timerToggle" onclick="App.toggleTimer()">Start</button> <button class="btn secondary" onclick="App.resetTimer()">Reset</button><p><button class="pill" onclick="App.closeTimer()">Schließen</button></p></div></div>
+<script src="app.js"></script>
+</body></html>
